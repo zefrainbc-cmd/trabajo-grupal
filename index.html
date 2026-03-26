@@ -1,221 +1,283 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
+<!--Lenguaje en español - ATL + SHIFT + A-->
+
 <head>
-<meta charset="UTF-8">
-<title>AnimeMax</title>
-
-<style>
-
-body{
-font-family: Arial;
-margin:0;
-background:#f2f2f2;
-}
-
-header{
-display:flex;
-align-items:center;
-justify-content:space-between;
-padding:15px;
-background:white;
-border-bottom:1px solid #ccc;
-}
-
-.logo{
-font-weight:bold;
-font-size:22px;
-}
-
-.search{
-width:300px;
-padding:6px;
-}
-
-nav a{
-margin:10px;
-text-decoration:none;
-color:black;
-font-weight:bold;
-}
-
-.banner{
-display:flex;
-justify-content:space-between;
-padding:40px;
-background:white;
-border-bottom:1px solid #ccc;
-}
-
-.banner img{
-width:400px;
-height:200px;
-background:#ddd;
-}
-
-button{
-padding:10px 20px;
-border:1px solid black;
-background:white;
-cursor:pointer;
-}
-
-.section{
-padding:30px;
-background:white;
-margin-top:10px;
-}
-
-.cards{
-display:flex;
-gap:20px;
-}
-
-.card{
-width:120px;
-height:80px;
-background:#ddd;
-}
-
-.trend{
-display:flex;
-gap:80px;
-}
-
-.trend-card{
-width:150px;
-height:150px;
-background:#ddd;
-position:relative;
-}
-
-.rank{
-position:absolute;
-top:0;
-left:0;
-background:white;
-padding:5px;
-font-weight:bold;
-}
-
-footer{
-text-align:center;
-padding:20px;
-background:white;
-margin-top:20px;
-}
-
-</style>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página de inicio</title>
+  <meta name="author" content="Victor Valdivia" />
+  <meta name="description" content="Desarrollo   Web" />
+  <meta name="keywords" content="educación, web, html5, css3, javascript" />
+  <link rel="icon" href="HA.webp" type="image/webp" />
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="CSS/media.css">
 </head>
 
 <body>
+  <!-- NAV - Barra de Navegación-->
+  <nav>
+    <div class="container">
+  <div class="con-nav">
+    <div class="logo">
+      
+    </div>
+    <div class="con-opciones">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicio.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>  
+      
+      
+    </div>
+    </div>
+  </nav>
+  <!-- NAV - Barra de Navegación-->
+  <!-- HEADER - Presentación-->
+  <header>
+    <div>
+      <h1>Bubumki Store</h1>
+      <p>
+        Ofrecemos Servicios de primera calidad podemos hacer mantenimientos y reconocer fallas
+en tu pc instalamos los Componentes que desees Para tu pc.
+Juega y estudia en la mejor Calidad
+      </p>
+      <button>Suscribete para recibir novedades</button>
+    </div>
+  </header>
+  <!-- HEADER - Presentación-->
+  <!-- MAIN - Información Principal-->
+  <main>
+    <section class="contenedor-imagenes-juegos">
+      <div class="container">
+        <div class="imagenes-juegos">
+          <div>
+            <img src="imagenes/j1.jpg" alt="">
+          </div>
+          <div>
+            <img src="imagenes/j2.jpg" alt="">
+          </div>
+          <div>
+            <img src="imagenes/j3.jpg" alt="">
+          </div>
+          <div>
+            <img src="imagenes/j4.jpg" alt="">
+          </div>
+        </div>
+        <div class="enlace">
+          <p><a href="#" class="p">EXPLORA EL CATÁLOGO</a><a href=""></a><img src="Imagenes/boton-derecha.svg" alt=""></p>
+        </div>
+    </section>
 
-<header>
+    <section class="sec2">
+        <div class="seccion2">
+          <div>
+            <video src="Videos/Doom.mp4" autoplay loop muted></video>
+          </div>
+          <div class="descripcion-juegos">
+            <h4 id="j1">DOOM: The Dark Ages</h4>
+            <h4 id="j2">Avowed</h4>
+            <h4 id="j3">South of Midnight</h4>
+            <div>
+            <h2>DOOM: The Dark Ages</h2>
+            <p>
+              DOOM: The Dark Ages cuenta la épica historia cinematográfica de origen de la ira de DOOM Slayer. Los jugadores se pondrán las botas manchadas de sangre de DOOM Slayer, en esta oscura y siniestra guerra medieval, jamás vista, contra el Infierno.
+            </p>
+          </div>
+            <button class="reservar">Comprar</button>
+            <button class="conocer">Conocer más</button>
+          </div>
+        </div>
+      
+    </section>
 
-<div class="logo">ANIMEMAX</div>
+    <section class="sec3">
 
-<input class="search" type="text" placeholder="Buscar">
+      <div class="container">
+        
+          <h1>Características de la app</h1>
+          <div class="caracteristicas">
+          <div class="serv">
+            <img src="imagenes/mensaje.svg" alt="">
+            <div>
+              <h4>Chat</h4>
+              <p>Chatea con un amigo o en grupo usando voz o texto. Comparte GIF, capturas de pantalla o clips de juegos.</p>
+            </div>
+          </div>
+          <div class="serv">
+            <img src="imagenes/campana.svg" alt="">
+            <div>
+              <h4>Notificaciones de la app</h4>
+              <p>No te pierdas ningún mensaje, invitación a un grupo o solicitud de amistad con las notificaciones de la app.</p>
+            </div>
+          </div>
+          <div class="serv">
+            <img src="imagenes/usuario.svg" alt="">
+            <div>
+              <h4>Personaliza tu perfil</h4>
+              <p>Exprésate con temas de fondo para tu perfil.</p>
+            </div>
+          </div>
+          <div class="serv">
+            <img src="imagenes/grupo.svg" alt="">
+            <div>
+              <h4>Vincula cuentas</h4>
+              <p>Conéctate con amigos de todas las redes sociales, incluidas Steam, Discord, Twitch y más.</p>
+            </div>
+          </div>
+        
+        </div>
+      </div>
+    </section>
 
-<nav>
-<a href="#">Inicio</a>
-<a href="emision.html">Emisión</a>
-<a href="popular.html">Popular</a>
-</nav>
+    <section class="sec4">
+      <div class="container">
+        <h1>Opiniones Destacadas</h1>
+      <div class="seccion4">
+        <img src="Imagenes/j5.jpg" alt="" class="jc">
+        <div class="comentarios">
+          <div>
+            <img src="Imagenes/usuario2.svg" alt="">
+            <h2>Acr0k19</h2>
+          </div>
+          
+          <span>30/04/2024</span><br>
+          <img src="Imagenes/comentarios.png" alt="" class="com">
+          <p>Este juego me hizo jugarlo por horas, lo jugaba para pasar el rato hasta esperar a que descargara los otros juegos que quería jugar pero a medida que lo iba jugando más se me hizo un vicio, es muy adictivo, las mecánicas de progreso están muy bien estructuradas, me encanta que cada vez que entre a un nivel vea algo diferente, buen juego.</p>
+        </div>
+      </div>
+      <div class="seccion4">
+        <img src="Imagenes/j6.jpeg" alt="" class="jc">
+        <div class="comentarios">
+          <div>
+            <img src="Imagenes/usuario2.svg" alt="">
+            <h2>KrisM172289</h2>
+          </div>
+          
+          <span>23/1/2024</span><br>
+          <img src="Imagenes/comentarios.png" alt="" class="com">
+          <p>No tuve infancia así que no se nada de Pokémon xd, pero este juego me hace entender todo sin sentirme perdido, es muy bueno, aunque me eh fijado que en la versión de steam puedes personalizar el nombre del personaje y de los Pals, no se si es cosa mía o les pasa a los demás.</p>
+        </div>
+      </div>
+    </div>
+    </section>
 
-</header>
+    <section class="sec5">
+      <div class="container">
+        <h2>Jugadores Destacados</h2>
+        <div class="cont-gamer">
+          <!-- gamer 1 -->
+          <div class="gamer">
+            <div class="cont-foto"><img src="Imagenes/jugador1.jpg" alt=""></div>
+            <div class="info-gamer">
+              <p class="nom-gamer">Faker</p>
+              <p class="juego-gamer">League of Legends</p>
+              <p class="nac">07-05-1996</p>
+            </div>
+          </div>
+          <!-- gamer 2 -->
+          <div class="gamer">
+            <div class="cont-foto"><img src="Imagenes/jugador2.jpg" alt=""></div>
+            <div div class="info-gamer">
+              <p class="nom-gamer">Kiles</p>
+              <p class="juego-gamer">Valorant</p>
+              <p class="nac">26-10-1997</p>
+            </div>
+          </div>
+          <!-- gamer3 -->
+          <div class="gamer">
+            <div class="cont-foto"><img src="Imagenes/jugador3.jpg" alt=""></div>
+            <div div class="info-gamer">
+              <p class="nom-gamer">Miracle</p>
+              <p class="juego-gamer">Dota 2</p>
+              <p class="nac">20-06-1997</p>
+            </div>
+          </div>
+          <!-- gamer 4 -->
+          <div class="gamer">
+            <div class="cont-foto"><img src="Imagenes/jugador 4.png" alt=""></div>
+            <div div class="info-gamer">
+              <p class="nom-gamer">Marc_By_8</p>
+              <p class="juego-gamer">Rocket League</p>
+              <p class="nac">27-03-2001</p>
+            </div>
+          </div>
 
-<div class="banner">
+        </div>
+      </div>
+      
 
-<div>
+    </section>
 
-<h1>Jujutsu kaisen</h1>
-<p>Yuji Itadori conoce el mundo de las Maldiciones al tragarse el dedo del Rey de las Maldiciones.</p>
 
-<button>▶ Ver ahora</button>
 
-</div>
+    <section>
+      <div class="portada2">
 
-<img src="https://via.placeholder.com/400x200">
+        <div class="p2">
+          <h1>Descubre tu próximo juego favorito</h1>
+          <p>
+            Disfruta de cientos de juegos de alta calidad para PC por un módico precio mensual, incluidos éxitos superventas y títulos independientes el mismo día de su lanzamiento. Además, obtén una suscripción a EA Play sin costo adicional. PC Game Pass se vende por separado.
+          </p>
+         <div class="enlace">
+            <p><a href="#" class="p">MÁS INFORMACIÓN</a><a href=""></a><img src="Imagenes/boton-derecha.svg" alt=""></p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</div>
+ 
 
-<div class="section">
+    
 
-<h2>Populares</h2>
+  
+      <section class="sec6"> 
+        <h2>Explorar Juegos</h2>
+        <div class="container"></div>
+        <div class="cont-carrusel">
+        <div class="carrusel">
+          <img src="Imagenes/c1.jpg" alt="">
+          <img src="Imagenes/c2.jpg" alt="">
+          <img src="Imagenes/c3.jpg" alt="">
+          <img src="Imagenes/c4.jpg" alt="">
+          <img src="Imagenes/c5.jpg" alt="">
+          <img src="Imagenes/c6.jpg" alt="">
+          <img src="Imagenes/c7.jpg" alt="">
+          <img src="Imagenes/c8.jpg" alt="">
+          <img src="Imagenes/c9.jpg" alt="">
+          <img src="Imagenes/c10.jpg" alt="">
+        </div>
 
-<div class="cards">
+      </div>
+      </div>
+       
 
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
+      </section>
+   
 
-</div>
 
-</div>
-
-<div class="section">
-
-<h2>Últimos episodios</h2>
-
-<div class="cards">
-
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-
-</div>
-
-</div>
-
-<div class="section">
-
-<h2>Recomendados</h2>
-
-<div class="cards">
-
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-<div class="card"></div>
-
-</div>
-
-</div>
-
-<div class="section">
-
-<h2>Tendencia</h2>
-
-<div class="trend">
-
-<div class="trend-card">
-<div class="rank">1°</div>
-</div>
-
-<div class="trend-card">
-<div class="rank">2°</div>
-</div>
-
-<div class="trend-card">
-<div class="rank">3°</div>
-</div>
-
-</div>
-
-</div>
-
-<footer>
-
-<p>Quienes somos | Trabaja con nosotros | Termino y condiciones | Cookies</p>
-
-<p>© Animax 2026 Anime Piratia S.A.C</p>
+  <!-- MAIN - Información Principal-->
+  </section>
+  <a href="https://web.whatsapp.com/" target="_blank"><img src="Imagenes/Whatssap.png" alt="" id="whatsapp"></a>
+  </main>
+  <!-- MAIN - Información Principal-->
+  <!-- FOOTER - Pie de página-->
+  <footer>
+    
+    <div class="footer02">
+      <div class="container">
+      
+      <h4>
+        Todos los Derechos Reservados - Copyright © 2026 BuBumKi Store
+      </h4>
+  </div>
+    </div>
 
 </footer>
-
+  <!-- FOOTER - Pie de página-->
 </body>
+
 </html>
